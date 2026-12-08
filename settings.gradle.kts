@@ -4,7 +4,7 @@ rootProject.name = "mcp-companion"
 
 pluginManagement {
     plugins {
-        id("org.jetbrains.kotlin.jvm") version "2.4.21"
+        id("org.jetbrains.kotlin.jvm") version "2.5.0"
         id("org.jetbrains.kotlin.plugin.serialization") version "2.4.21"
         id("org.jetbrains.changelog") version "2.5.0"
         // detekt 2.x: 1.23.8 (latest 1.x) embeds Kotlin 2.0.21; 2.0.0-alpha.6 embeds Kotlin 2.4.10, matching 2.4.21.
