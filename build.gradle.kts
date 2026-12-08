@@ -150,7 +150,7 @@ testing {
             useJUnitJupiter()
             dependencies {
                 // kotlin.stdlib.default.dependency=false (the plugin gets it from the IDE) also applies here.
-                implementation("org.jetbrains.kotlin:kotlin-stdlib:2.4.21")
+                implementation("org.jetbrains.kotlin:kotlin-stdlib:2.5.0")
                 implementation("com.lemonappdev:konsist:1.0.0-beta.1")
             }
             targets.configureEach {
